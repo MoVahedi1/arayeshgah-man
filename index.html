@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آرایشگاه زینالی | نهایت جذابیت و استایل در قم</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            100: '#fbf3db',
+                            200: '#f5e6b5',
+                            300: '#f0dfa8',
+                            400: '#e4c465',
+                            500: '#d4af37', // اصلی
+                            600: '#aa8c2c',
+                            700: '#806820',
+                        },
+                        dark: {
+                            950: '#020202', // مشکی خالص‌تر
+                            900: '#050505',
+                            800: '#0a0a0f',
+                            700: '#12121a',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                        serif: ['Playfair Display', 'Cormorant Garamond', 'serif'],
+                        display: ['Playfair Display', 'serif'],
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Premium font imports already loaded in head */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #050505;
+            color: #f8fafc;
+            overflow-x: hidden;
+            position: relative;
+            font-family: 'Vazirmatn', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+
+        /* Enhanced Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .font-display {
+            font-family: 'Playfair Display', 'Cormorant Garamond', serif;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+        }
+
+        /* --- Animated Background Particles --- */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(212, 175, 55, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(212, 175, 55, 0.02) 0%, transparent 50%),
+                radial-gradient(circle at 40% 20%, rgba(212, 175, 55, 0.02) 0%, transparent 50%);
+            z-index: -1;
+            animation: particleFloat 20s ease-in-out infinite;
+        }
+
+        @keyframes particleFloat {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-20px) scale(1.05); }
+        }
+
+        /* --- Hero & Backgrounds --- */
+        .hero-bg {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -2;
+        }
+        .hero-bg img {
+            width: 100%; height: 100%; object-fit: cover;
+            filter: brightness(0.6) contrast(1.2) saturate(0.8); /* Darker mood for barber */
+            transform: scale(1.05);
+            animation: breathe 25s infinite alternate ease-in-out;
+        }
+        @keyframes breathe {
+            from { transform: scale(1.05) rotate(0deg); }
+            to { transform: scale(1.15) rotate(0.5deg); }
+        }
+
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: 
+                radial-gradient(ellipse at top, rgba(212, 175, 55, 0.05) 0%, transparent 50%),
+                linear-gradient(to bottom, transparent 0%, rgba(5, 5, 5, 0.4) 100%);
+            pointer-events: none;
+        }
+
+        /* --- Glassmorphism Advanced --- */
+        .glass-panel {
+            background: rgba(15, 15, 20, 0.75);
+            backdrop-filter: blur(30px) saturate(200%);
+            -webkit-backdrop-filter: blur(30px) saturate(200%);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 
+                0 8px 32px 0 rgba(0, 0, 0, 0.7),
+                0 0 0 1px rgba(212, 175, 55, 0.05),
+                inset 0 1px 0 rgba(255, 255, 255, 0.15),
+                inset 0 -1px 0 rgba(0, 0, 0, 0.2);
+        }
+        .glass-panel-light {
+             background: rgba(255, 255, 255, 0.06);
+             backdrop-filter: blur(20px) saturate(200%);
+             -webkit-backdrop-filter: blur(20px) saturate(200%);
+             border: 1px solid rgba(255, 255, 255, 0.1);
+             box-shadow: 
+                 0 8px 32px rgba(0, 0, 0, 0.4),
+                 0 0 0 1px rgba(212, 175, 55, 0.08),
+                 inset 0 1px 0 rgba(255, 255, 255, 0.08),
+                 inset 0 -1px 0 rgba(0, 0, 0, 0.15);
+        }
+
+        .glass-input {
+            background: rgba(0, 0, 0, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: white;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-input:focus {
+            border-color: #d4af37;
+            background: rgba(0, 0, 0, 0.85);
+            box-shadow: 
+                0 0 20px rgba(212, 175, 55, 0.2),
+                inset 0 0 10px rgba(212, 175, 55, 0.05);
+            transform: translateY(-1px);
+        }
+
+        /* --- Typography & Branding --- */
+        .logo-text {
+            font-family: 'Playfair Display', 'Cormorant Garamond', serif;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            background: linear-gradient(135deg, #fbf3db 0%, #d4af37 25%, #f0dfa8 50%, #d4af37 75%, #fbf3db 100%);
+            background-size: 300% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: shine 6s linear infinite;
+            filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.3));
+        }
+        @keyframes shine {
+            0% { background-position: 0% center; }
+            100% { background-position: 300% center; }
+        }
+
+        .text-gradient-gold {
+            font-family: 'Playfair Display', 'Cormorant Garamond', serif;
+            background: linear-gradient(135deg, #fff 0%, #f0dfa8 50%, #d4af37 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            filter: drop-shadow(0 2px 4px rgba(212, 175, 55, 0.2));
+            font-weight: 600;
+            letter-spacing: 0.01em;
+        }
+
+        /* --- Enhanced Hero Typography --- */
+        .hero-subtitle {
+            font-family: 'Vazirmatn', sans-serif;
+            font-weight: 300;
+            letter-spacing: 0.5em;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            background: linear-gradient(135deg, 
+                rgba(212, 175, 55, 0.6) 0%, 
+                rgba(240, 223, 168, 0.8) 30%,
+                rgba(212, 175, 55, 0.9) 60%,
+                rgba(240, 223, 168, 0.7) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            background-size: 200% auto;
+            animation: shimmer 4s linear infinite;
+            filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.4));
+            position: relative;
+        }
+        @keyframes shimmer {
+            0% { background-position: 0% center; }
+            100% { background-position: 200% center; }
+        }
+
+        .hero-title-main {
+            font-family: 'Vazirmatn', sans-serif;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+            color: #ffffff;
+            text-shadow: 
+                0 0 20px rgba(255, 255, 255, 0.1),
+                0 4px 12px rgba(0, 0, 0, 0.5),
+                0 2px 4px rgba(0, 0, 0, 0.3);
+            position: relative;
+        }
+
+        .hero-title-accent {
+            font-family: 'Vazirmatn', sans-serif;
+            font-weight: 900;
+            letter-spacing: 0.05em;
+            line-height: 1.4;
+            padding-top: 0.2em;
+            padding-bottom: 0.2em;
+            background: linear-gradient(135deg, 
+                #ffffff 0%,
+                #fbf3db 15%,
+                #f0dfa8 30%,
+                #d4af37 50%,
+                #f0dfa8 70%,
+                #fbf3db 85%,
+                #ffffff 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            background-size: 400% 400%;
+            animation: waveGradient 6s ease-in-out infinite, breatheScale 4s ease-in-out infinite;
+            position: relative;
+            display: inline-block;
+            overflow: visible;
+            transform-origin: center;
+        }
+        @keyframes waveGradient {
+            0% { background-position: 0% 50%; }
+            25% { background-position: 100% 0%; }
+            50% { background-position: 100% 100%; }
+            75% { background-position: 0% 100%; }
+            100% { background-position: 0% 50%; }
+        }
+        @keyframes breatheScale {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+
+        .hero-description {
+            font-family: 'Vazirmatn', sans-serif;
+            font-weight: 300;
+            font-size: 1.125rem;
+            line-height: 2;
+            color: rgba(255, 255, 255, 0.85);
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+            letter-spacing: 0.02em;
+            position: relative;
+        }
+        .hero-description::before {
+            content: '';
+            position: absolute;
+            top: -10px;
+            right: 50%;
+            transform: translateX(50%);
+            width: 60px;
+            height: 2px;
+            background: linear-gradient(90deg, 
+                transparent 0%,
+                rgba(212, 175, 55, 0.5) 50%,
+                transparent 100%);
+            opacity: 0.6;
+        }
+
+        /* --- Buttons --- */
+        .btn-gold {
+            background: linear-gradient(135deg, #d4af37 0%, #b8941f 50%, #997b1f 100%);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 1;
+            box-shadow: 
+                0 4px 15px rgba(212, 175, 55, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.2);
+        }
+        .btn-gold:hover {
+            box-shadow: 
+                0 8px 30px rgba(212, 175, 55, 0.6),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+            transform: translateY(-3px) scale(1.02);
+        }
+
+        .btn-outline-gold {
+            border: 2px solid #d4af37;
+            color: #d4af37;
+            background: transparent;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-outline-gold:hover {
+            background: #d4af37;
+            color: #000;
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.5);
+            transform: translateY(-2px);
+        }
+
+        /* --- Cards --- */
+        .property-card { 
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+        }
+        .property-card:hover { 
+            transform: translateY(-16px) scale(1.02);
+            box-shadow: 
+                0 20px 60px rgba(0, 0, 0, 0.5),
+                0 0 30px rgba(212, 175, 55, 0.2);
+        }
+        .property-card:hover .card-img { 
+            transform: scale(1.15);
+            filter: brightness(1.1) contrast(1.05);
+        }
+        
+        .card-img-container { 
+            overflow: hidden; 
+            border-radius: 1rem 1rem 0 0;
+            position: relative;
+        }
+        .card-img { 
+            transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1), filter 0.5s;
+        }
+
+        /* --- Swiper --- */
+        .swiper-pagination-bullet { 
+            background: rgba(255, 255, 255, 0.4); 
+            opacity: 0.5; 
+        }
+        .swiper-pagination-bullet-active { 
+            background: linear-gradient(135deg, #d4af37, #f0dfa8);
+            opacity: 1; 
+        }
+        
+        /* --- Animations --- */
+        .fade-up { 
+            opacity: 0; 
+            transform: translateY(50px); 
+            transition: all 1.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+        .fade-up.visible { 
+            opacity: 1; 
+            transform: translateY(0);
+        }
+
+        /* --- Scrollbar --- */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { 
+            background: #050505;
+        }
+        ::-webkit-scrollbar-thumb { 
+            background: linear-gradient(to bottom, #333, #555);
+            border: 2px solid #050505;
+        }
+        ::-webkit-scrollbar-thumb:hover { 
+            background: linear-gradient(to bottom, #d4af37, #b8941f);
+        }
+
+        /* --- Navbar Styles --- */
+        .navbar {
+            background: rgba(5, 5, 5, 0.7);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .navbar.scrolled {
+            background: rgba(5, 5, 5, 0.95);
+            box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+        }
+
+        .nav-link {
+            position: relative;
+            font-weight: 500;
+            padding: 0.625rem 1.25rem;
+            transition: all 0.4s;
+        }
+        .nav-link:hover {
+            color: #d4af37;
+        }
+
+        /* --- Glow Effects --- */
+        .glow-gold {
+            text-shadow: 
+                0 0 10px rgba(212, 175, 55, 0.5),
+                0 0 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .service-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+            border-color: rgba(212, 175, 55, 0.3);
+        }
+        .service-card:hover .service-icon {
+            transform: scale(1.15) rotate(5deg);
+            color: #d4af37;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-black font-sans">
+
+    <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=2074&auto=format&fit=crop" alt="Zeinali Barbershop Qom">
+        <div class="absolute inset-0 bg-gradient-to-t from-dark-900/90 via-dark-900/50 to-dark-900/20"></div>
+    </div>
+
+    <nav class="fixed top-0 w-full z-50 transition-all duration-300 border-b border-white/5 bg-black/60 backdrop-blur-md shadow-lg shadow-black/20" id="navbar">
+        <div class="container mx-auto px-4 sm:px-6 py-3 sm:py-4 flex justify-between items-center">
+            
+            <button class="mobile-menu-btn lg:hidden text-gold-400 text-xl sm:text-2xl transition-transform hover:scale-110" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <a href="#" class="flex flex-col items-center group">
+                <span class="logo-text text-2xl sm:text-3xl md:text-4xl font-black tracking-[0.2em] uppercase group-hover:scale-105 transition-transform">ZEINALI</span>
+                <span class="text-[0.6rem] text-gold-200 tracking-[0.4em] uppercase opacity-70 hidden md:block">MEN'S BARBERSHOP</span>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-2 xl:gap-4 text-sm xl:text-base">
+                <a href="#home" class="nav-link active text-gray-200" data-section="home">
+                    <span><i class="fas fa-home text-xs ml-1"></i> صفحه اصلی</span>
+                </a>
+                <a href="#featured" class="nav-link text-gray-200" data-section="featured">
+                    <span><i class="fas fa-cut text-xs ml-1"></i> مدل‌ها و خدمات</span>
+                </a>
+                <a href="#services" class="nav-link text-gray-200" data-section="services">
+                    <span><i class="fas fa-star text-xs ml-1"></i> پکیج داماد</span>
+                </a>
+                <a href="#about" class="nav-link text-gray-200" data-section="about">
+                    <span><i class="fas fa-address-card text-xs ml-1"></i> درباره ما</span>
+                </a>
+            </div>
+
+            <button class="hidden lg:flex items-center gap-2 text-black bg-gold-500 hover:bg-gold-400 font-bold px-6 py-2 rounded-lg text-sm transition-all shadow-[0_0_15px_rgba(212,175,55,0.4)] hover:shadow-[0_0_25px_rgba(212,175,55,0.6)]">
+                <span>۰۲۵-۳۳۳۳XXXX</span>
+                <i class="fas fa-phone-alt animate-pulse"></i>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="fixed inset-0 bg-dark-950/98 backdrop-blur-xl z-50 transform translate-x-full transition-transform duration-500 lg:hidden flex flex-col items-center justify-center gap-8">
+            <button class="mobile-menu-close-btn absolute top-6 right-6 text-gold-500 text-2xl hover:rotate-90 transition-transform" onclick="toggleMenu()"><i class="fas fa-times"></i></button>
+            <span class="logo-text text-4xl mb-6">ZEINALI</span>
+            <a href="#" class="text-2xl text-white font-light hover:text-gold-400">رزرو نوبت</a>
+            <a href="#" class="text-2xl text-white font-light hover:text-gold-400">خدمات اصلاح</a>
+            <a href="#" class="text-2xl text-white font-light hover:text-gold-400">پکیج VIP</a>
+            <a href="#" class="text-2xl text-white font-light hover:text-gold-400">تماس با ما</a>
+            <div class="mt-8 flex gap-6 text-gold-400 text-2xl">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-telegram"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center items-center text-center px-4 sm:px-6 pt-20 sm:pt-24 pb-12 sm:pb-16 relative overflow-hidden">
+        
+        <div class="absolute top-1/4 left-10 w-px h-32 bg-gradient-to-b from-transparent via-gold-500 to-transparent opacity-50 hidden lg:block animate-pulse"></div>
+        <div class="absolute bottom-1/4 right-10 w-px h-32 bg-gradient-to-b from-transparent via-gold-500 to-transparent opacity-50 hidden lg:block animate-pulse" style="animation-delay: 1s;"></div>
+        
+        <div class="absolute inset-0 overflow-hidden pointer-events-none">
+            <div class="absolute top-1/4 left-1/4 w-2 h-2 bg-gold-500/30 rounded-full blur-sm animate-pulse" style="animation-duration: 3s; animation-delay: 0s;"></div>
+            <div class="absolute top-1/3 right-1/3 w-1.5 h-1.5 bg-gold-400/40 rounded-full blur-sm animate-pulse" style="animation-duration: 4s; animation-delay: 1.5s;"></div>
+        </div>
+
+        <div class="max-w-6xl mx-auto space-y-4 sm:space-y-6 md:space-y-8 fade-up relative z-10">
+            <h2 class="hero-subtitle text-xs sm:text-sm md:text-base lg:text-lg mb-2 sm:mb-4">با مدیریت آقای ابراهیم زینالی</h2>
+            <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-7xl xl:text-8xl">
+                <span class="hero-title-main block mb-2 sm:mb-4 md:mb-6">خلق استایلی</span>
+                <span class="hero-title-accent text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl block mt-2 sm:mt-4 md:mt-6">منحصـر به فـرد</span>
+            </h1>
+            <p class="hero-description max-w-3xl mx-auto mt-6 sm:mt-8 md:mt-12 px-2 sm:px-4 text-sm sm:text-base md:text-lg">
+                تجربه‌ای متفاوت از خدمات آرایشگری مردانه در محیطی لوکس و آرام. ارائه دهنده جدیدترین متدهای اصلاح مو و گریم داماد در قم.
+            </p>
+        </div>
+
+        <div class="w-full max-w-5xl mt-8 sm:mt-12 md:mt-16 fade-up relative z-10" style="transition-delay: 0.2s;">
+            
+            <button onclick="toggleSearch()" class="md:hidden w-full max-w-xs mx-auto mb-4 glass-panel border border-gold-500/30 text-gold-400 py-3 sm:py-4 rounded-xl flex items-center justify-center gap-2 sm:gap-3 hover:bg-gold-500/10 transition text-sm sm:text-base">
+                <i class="fas fa-calendar-check"></i> رزرو نوبت آنلاین
+                <i id="search-arrow" class="fas fa-chevron-down transition-transform duration-300"></i>
+            </button>
+
+            <div id="search-container" class="hidden md:block glass-panel p-3 rounded-2xl mx-4 transition-all duration-300">
+                <form class="grid grid-cols-1 md:grid-cols-12 gap-2 items-center">
+                    
+                    <div class="md:col-span-4 relative group h-full">
+                        <div class="absolute right-4 top-1/2 -translate-y-1/2 text-gold-500"><i class="fas fa-user"></i></div>
+                        <input type="text" placeholder="نام و نام خانوادگی..." class="glass-input w-full h-full rounded-xl py-4 pr-10 pl-4 outline-none placeholder-gray-400 text-sm sm:text-base">
+                    </div>
+
+                    <div class="md:col-span-3 relative group h-full">
+                        <select class="glass-input w-full h-full rounded-xl py-4 pr-10 pl-4 outline-none appearance-none cursor-pointer text-sm sm:text-base">
+                            <option class="bg-dark-800 text-gray-400">نوع خدمات</option>
+                            <option class="bg-dark-800 text-white">اصلاح مو و فید</option>
+                            <option class="bg-dark-800 text-white">استایل ریش و حوله گرم</option>
+                            <option class="bg-dark-800 text-white">پاکسازی پوست (فیشال)</option>
+                            <option class="bg-dark-800 text-white">گریم داماد</option>
+                        </select>
+                        <i class="fas fa-chevron-down absolute left-4 top-1/2 -translate-y-1/2 text-xs text-gold-500"></i>
+                    </div>
+
+                    <div class="md:col-span-3 relative group h-full">
+                        <select class="glass-input w-full h-full rounded-xl py-4 pr-10 pl-4 outline-none appearance-none cursor-pointer text-sm sm:text-base">
+                            <option class="bg-dark-800 text-gray-400">روز رزرو</option>
+                            <option class="bg-dark-800 text-white">امروز</option>
+                            <option class="bg-dark-800 text-white">فردا</option>
+                            <option class="bg-dark-800 text-white">پایان هفته</option>
+                        </select>
+                        <i class="fas fa-calendar-alt absolute left-4 top-1/2 -translate-y-1/2 text-xs text-gold-500"></i>
+                    </div>
+
+                    <div class="md:col-span-2 h-full">
+                        <button type="button" class="btn-gold w-full h-full py-4 rounded-xl text-black font-bold shadow-lg flex items-center justify-center gap-2 text-sm sm:text-base">
+                            <span>درخواست</span>
+                            <i class="fas fa-arrow-left text-sm"></i>
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+            
+            <div id="mobile-search-container" class="md:hidden glass-panel p-4 rounded-2xl mx-4 transition-all duration-300 hidden">
+                <form class="space-y-3">
+                    <div class="relative">
+                        <div class="absolute right-4 top-1/2 -translate-y-1/2 text-gold-500"><i class="fas fa-user"></i></div>
+                        <input type="text" placeholder="نام شما..." class="glass-input w-full rounded-xl py-3 pr-10 pl-4 outline-none placeholder-gray-400 text-sm">
+                    </div>
+                    <div class="relative">
+                        <select class="glass-input w-full rounded-xl py-3 pr-10 pl-4 outline-none appearance-none cursor-pointer text-sm">
+                            <option class="bg-dark-800 text-gray-400">انتخاب خدمات</option>
+                            <option class="bg-dark-800 text-white">اصلاح VIP</option>
+                            <option class="bg-dark-800 text-white">پاکسازی پوست</option>
+                            <option class="bg-dark-800 text-white">کراتینه مو</option>
+                        </select>
+                        <i class="fas fa-chevron-down absolute left-4 top-1/2 -translate-y-1/2 text-xs text-gold-500"></i>
+                    </div>
+                    <div class="relative">
+                        <input type="tel" placeholder="شماره تماس..." class="glass-input w-full rounded-xl py-3 pr-10 pl-4 outline-none placeholder-gray-400 text-sm">
+                        <i class="fas fa-phone absolute right-4 top-1/2 -translate-y-1/2 text-xs text-gold-500"></i>
+                    </div>
+                    <button type="button" class="btn-gold w-full py-3 rounded-xl text-black font-bold shadow-lg flex items-center justify-center gap-2 text-sm">
+                        <span>ثبت نوبت</span>
+                        <i class="fas fa-check text-sm"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <a href="#featured" class="absolute bottom-6 sm:bottom-10 left-1/2 -translate-x-1/2 text-gold-400 animate-bounce cursor-pointer group">
+            <div class="relative">
+                <i class="fas fa-chevron-down text-xl sm:text-2xl group-hover:text-gold-300 transition-colors"></i>
+                <div class="absolute inset-0 bg-gold-500/20 rounded-full blur-xl opacity-0 group-hover:opacity-100 transition-opacity -z-10"></div>
+            </div>
+        </a>
+    </section>
+
+    <div class="bg-dark-900 border-b border-white/5 relative z-20 overflow-hidden">
+        <div class="absolute inset-0 opacity-5" style="background-image: linear-gradient(90deg, transparent 0%, rgba(212,175,55,0.1) 50%, transparent 100%);"></div>
+        <div class="container mx-auto px-4 sm:px-6 py-8 sm:py-12 relative z-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 md:gap-8 text-center divide-x divide-x-reverse divide-white/10">
+                <div class="fade-up group" style="transition-delay: 0s;">
+                    <div class="relative inline-block">
+                        <p class="text-3xl sm:text-4xl md:text-5xl font-black text-white mb-1 sm:mb-2 group-hover:scale-110 transition-transform duration-300 glow-gold">۱۵+</p>
+                        <div class="absolute -inset-2 bg-gold-500/10 rounded-lg blur-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    </div>
+                    <p class="text-gold-500 text-[10px] sm:text-xs tracking-wider uppercase font-medium">سال تجربه حرفه‌ای</p>
+                </div>
+                <div class="fade-up group" style="transition-delay: 0.1s;">
+                    <div class="relative inline-block">
+                        <p class="text-3xl sm:text-4xl md:text-5xl font-black text-white mb-1 sm:mb-2 group-hover:scale-110 transition-transform duration-300 glow-gold">۵K</p>
+                        <div class="absolute -inset-2 bg-gold-500/10 rounded-lg blur-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    </div>
+                    <p class="text-gold-500 text-[10px] sm:text-xs tracking-wider uppercase font-medium">مشتری راضی</p>
+                </div>
+                <div class="fade-up group" style="transition-delay: 0.2s;">
+                    <div class="relative inline-block">
+                        <p class="text-3xl sm:text-4xl md:text-5xl font-black text-white mb-1 sm:mb-2 group-hover:scale-110 transition-transform duration-300 glow-gold">۱۰۰</p>
+                        <div class="absolute -inset-2 bg-gold-500/10 rounded-lg blur-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    </div>
+                    <p class="text-gold-500 text-[10px] sm:text-xs tracking-wider uppercase font-medium">گریم تخصصی داماد</p>
+                </div>
+                <div class="fade-up group" style="transition-delay: 0.3s;">
+                    <div class="relative inline-block">
+                        <p class="text-3xl sm:text-4xl md:text-5xl font-black text-white mb-1 sm:mb-2 group-hover:scale-110 transition-transform duration-300 glow-gold">VIP</p>
+                        <div class="absolute -inset-2 bg-gold-500/10 rounded-lg blur-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    </div>
+                    <p class="text-gold-500 text-[10px] sm:text-xs tracking-wider uppercase font-medium">خدمات ویژه</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="featured" class="relative py-12 sm:py-16 md:py-24 bg-dark-900">
+        <div class="absolute inset-0 opacity-5" style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%23d4af37\' fill-opacity=\'1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+
+        <div class="container mx-auto px-4 sm:px-6 relative z-10">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-8 sm:mb-12 md:mb-16 fade-up">
+                <div>
+                    <h4 class="text-gold-500 font-bold tracking-widest mb-2 uppercase text-xs sm:text-sm glow-gold">گالری خدمات ما</h4>
+                    <h2 class="text-2xl sm:text-3xl md:text-5xl font-black text-white">استایل‌های <span class="text-2xl sm:text-3xl md:text-5xl !font-black !font-sans text-gradient-gold" style="font-family: 'Vazirmatn', sans-serif !important; font-weight: 900 !important;">ترند سال</span></h2>
+                </div>
+                <a href="#" class="hidden md:inline-flex items-center gap-2 text-gray-400 hover:text-white transition-all group border-b-2 border-transparent hover:border-gold-500 pb-1 hover:scale-105">
+                    مشاهده نمونه کارهای بیشتر <i class="fas fa-arrow-left group-hover:-translate-x-2 transition-transform text-gold-500 group-hover:text-gold-400"></i>
+                </a>
+            </div>
+
+            <div class="swiper mySwiper pb-12 sm:pb-16 fade-up">
+                <div class="swiper-wrapper">
+                    
+                    <div class="swiper-slide h-auto">
+                        <div class="glass-panel-light rounded-none p-0 property-card h-full flex flex-col group overflow-hidden border border-white/5 hover:border-gold-500/30">
+                            <div class="card-img-container h-64 sm:h-80 relative overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?q=80&w=987&auto=format&fit=crop" class="card-img w-full h-full object-cover">
+                                <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition duration-500"></div>
+                                <div class="absolute top-4 right-4 bg-dark-900/90 backdrop-blur-md text-gold-400 px-4 py-1.5 text-xs font-bold uppercase tracking-wider border border-gold-500/30 shadow-[0_0_15px_rgba(212,175,55,0.3)] group-hover:shadow-[0_0_25px_rgba(212,175,55,0.5)] transition-all">
+                                    پرطرفدار
+                                </div>
+                                <div class="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/95 via-black/80 to-transparent">
+                                    <div class="text-xl font-black text-white glow-gold">کلاسیک و فید <span class="text-sm font-normal text-gray-300 block mt-1">طراحی دقیق خط ریش</span></div>
+                                </div>
+                            </div>
+                            <div class="p-4 sm:p-6 flex-1 flex flex-col bg-dark-800">
+                                <h3 class="text-lg sm:text-xl font-bold text-white mb-2 group-hover:text-gold-400 transition">اصلاح تخصصی مو</h3>
+                                <div class="flex flex-wrap items-center gap-2 sm:gap-4 text-gray-400 text-xs sm:text-sm mb-4 sm:mb-6 border-b border-white/5 pb-3 sm:pb-4">
+                                    <span><i class="fas fa-clock text-gold-500 ml-1"></i> ۴۵ دقیقه</span>
+                                    <span><i class="fas fa-wind text-gold-500 ml-1"></i> سشوار و حالت</span>
+                                    <span><i class="fas fa-spray-can text-gold-500 ml-1"></i> واکس مو</span>
+                                </div>
+                                <button class="w-full py-2.5 sm:py-3 mt-auto border-2 border-gold-500 text-gold-500 hover:bg-gold-500 hover:text-black transition-all uppercase text-xs sm:text-sm font-bold tracking-wider relative overflow-hidden group/btn">
+                                    <span class="relative z-10">رزرو این سرویس</span>
+                                    <div class="absolute inset-0 bg-gold-500 transform scale-x-0 group-hover/btn:scale-x-100 transition-transform origin-right duration-300"></div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide h-auto">
+                        <div class="glass-panel-light rounded-none p-0 property-card h-full flex flex-col group overflow-hidden border border-white/5 hover:border-gold-500/30">
+                            <div class="card-img-container h-64 sm:h-80 relative overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=2070&auto=format&fit=crop" class="card-img w-full h-full object-cover">
+                                <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition duration-500"></div>
+                                <div class="absolute top-4 right-4 bg-dark-900/90 backdrop-blur-md text-white px-3 sm:px-4 py-1 sm:py-1.5 text-[10px] sm:text-xs font-bold uppercase tracking-wider border border-white/30 shadow-[0_0_15px_rgba(255,255,255,0.2)] group-hover:shadow-[0_0_25px_rgba(255,255,255,0.3)] transition-all">
+                                    ریلکسیشن
+                                </div>
+                                <div class="absolute bottom-0 left-0 w-full p-3 sm:p-4 bg-gradient-to-t from-black/95 via-black/80 to-transparent">
+                                    <div class="text-xl sm:text-2xl font-black text-white glow-gold">اصلاح ریش <span class="text-xs sm:text-sm font-normal text-gray-300 block mt-1">با حوله گرم و روغن گیاهی</span></div>
+                                </div>
+                            </div>
+                            <div class="p-4 sm:p-6 flex-1 flex flex-col bg-dark-800">
+                                <h3 class="text-lg sm:text-xl font-bold text-white mb-2 group-hover:text-gold-400 transition">آنکارد و فرم دهی</h3>
+                                <div class="flex flex-wrap items-center gap-2 sm:gap-4 text-gray-400 text-xs sm:text-sm mb-4 sm:mb-6 border-b border-white/5 pb-3 sm:pb-4">
+                                    <span><i class="fas fa-clock text-gold-500 ml-1"></i> ۳۰ دقیقه</span>
+                                    <span><i class="fas fa-temperature-hot text-gold-500 ml-1"></i> کمپرس گرم</span>
+                                    <span><i class="fas fa-leaf text-gold-500 ml-1"></i> لوسیون</span>
+                                </div>
+                                <button class="w-full py-2.5 sm:py-3 mt-auto border-2 border-gold-500 text-gold-500 hover:bg-gold-500 hover:text-black transition-all uppercase text-xs sm:text-sm font-bold tracking-wider relative overflow-hidden group/btn">
+                                    <span class="relative z-10">رزرو این سرویس</span>
+                                    <div class="absolute inset-0 bg-gold-500 transform scale-x-0 group-hover/btn:scale-x-100 transition-transform origin-right duration-300"></div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                     <div class="swiper-slide h-auto">
+                        <div class="glass-panel-light rounded-none p-0 property-card h-full flex flex-col group overflow-hidden border border-white/5 hover:border-gold-500/30">
+                            <div class="card-img-container h-64 sm:h-80 relative overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1503951914875-befbb7135952?q=80&w=2070&auto=format&fit=crop" class="card-img w-full h-full object-cover">
+                                <div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition duration-500"></div>
+                                <div class="absolute top-4 right-4 bg-gradient-to-r from-gold-500 to-gold-400 text-black px-3 sm:px-4 py-1 sm:py-1.5 text-[10px] sm:text-xs font-bold uppercase tracking-wider shadow-[0_0_20px_rgba(212,175,55,0.6)] group-hover:shadow-[0_0_30px_rgba(212,175,55,0.8)] transition-all">
+                                    VIP داماد
+                                </div>
+                                <div class="absolute bottom-0 left-0 w-full p-3 sm:p-4 bg-gradient-to-t from-black/95 via-black/80 to-transparent">
+                                    <div class="text-xl sm:text-2xl font-black text-white glow-gold">پکیج رویال <span class="text-xs sm:text-sm font-normal text-gray-300 block mt-1">گریم، پاکسازی و استایل نهایی</span></div>
+                                </div>
+                            </div>
+                            <div class="p-4 sm:p-6 flex-1 flex flex-col bg-dark-800">
+                                <h3 class="text-lg sm:text-xl font-bold text-white mb-2 group-hover:text-gold-400 transition">پکیج کامل داماد</h3>
+                                <div class="flex flex-wrap items-center gap-2 sm:gap-4 text-gray-400 text-xs sm:text-sm mb-4 sm:mb-6 border-b border-white/5 pb-3 sm:pb-4">
+                                    <span><i class="fas fa-gem text-gold-500 ml-1"></i> گریم تخصصی</span>
+                                    <span><i class="fas fa-mask text-gold-500 ml-1"></i> فیشال کامل</span>
+                                    <span><i class="fas fa-crown text-gold-500 ml-1"></i> مشاوره</span>
+                                </div>
+                                <button class="w-full py-2.5 sm:py-3 mt-auto border-2 border-gold-500 text-gold-500 hover:bg-gold-500 hover:text-black transition-all uppercase text-xs sm:text-sm font-bold tracking-wider relative overflow-hidden group/btn">
+                                    <span class="relative z-10">مشاوره رایگان</span>
+                                    <div class="absolute inset-0 bg-gold-500 transform scale-x-0 group-hover/btn:scale-x-100 transition-transform origin-right duration-300"></div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="swiper-pagination !-bottom-0"></div>
+            </div>
+            
+            <div class="text-center md:hidden fade-up">
+                <a href="#" class="btn-outline-gold px-8 py-3 rounded-full inline-block font-bold">مشاهده تمام خدمات</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="services" class="py-12 sm:py-16 md:py-24 bg-dark-800 relative border-t border-white/5 overflow-hidden">
+        <div class="absolute inset-0 opacity-5" style="background-image: radial-gradient(circle at 30% 50%, rgba(212,175,55,0.1) 0%, transparent 50%);"></div>
+        <div class="container mx-auto px-4 sm:px-6 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-12 md:mb-16 fade-up">
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-black text-white mb-3 sm:mb-4" style="font-weight: 800; letter-spacing: -0.02em;">چرا آرایشگاه <span class="text-2xl sm:text-3xl md:text-4xl text-gold-500 glow-gold !font-black" style="font-family: 'Vazirmatn', sans-serif !important; font-weight: 800 !important; font-style: normal !important; letter-spacing: -0.02em !important;">زینالی</span>؟</h2>
+                <p class="text-gray-400 text-sm sm:text-base md:text-lg px-4" style="font-weight: 300; line-height: 1.8;">ما فقط موهای شما را کوتاه نمی‌کنیم؛ ما به شخصیت و استایل شما احترام می‌گذاریم.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                <div class="service-card p-6 sm:p-8 rounded-2xl bg-dark-900 border border-white/5 hover:border-gold-500/50 group text-center fade-up">
+                    <div class="service-icon w-14 h-14 sm:w-16 sm:h-16 mx-auto bg-gradient-to-br from-dark-800 to-dark-700 rounded-full flex items-center justify-center mb-4 sm:mb-6 shadow-[0_0_20px_rgba(212,175,55,0.1)]">
+                        <i class="fas fa-scissors text-xl sm:text-2xl text-gold-500"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-2 sm:mb-3 group-hover:text-gold-400 transition-colors">ابزار کاملا استریل</h3>
+                    <p class="text-gray-500 text-xs sm:text-sm leading-relaxed group-hover:text-gray-400 transition-colors">بهداشت اولویت اول ماست. تمامی ابزارها پس از هر بار استفاده با دستگاه‌های پیشرفته استریل می‌شوند.</p>
+                </div>
+                
+                <div class="service-card p-6 sm:p-8 rounded-2xl bg-dark-900 border border-white/5 hover:border-gold-500/50 group text-center fade-up" style="transition-delay: 0.1s;">
+                    <div class="service-icon w-14 h-14 sm:w-16 sm:h-16 mx-auto bg-gradient-to-br from-dark-800 to-dark-700 rounded-full flex items-center justify-center mb-4 sm:mb-6 shadow-[0_0_20px_rgba(212,175,55,0.1)]">
+                        <i class="fas fa-pump-soap text-xl sm:text-2xl text-gold-500"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-2 sm:mb-3 group-hover:text-gold-400 transition-colors">محصولات برند و اورجینال</h3>
+                    <p class="text-gray-500 text-xs sm:text-sm leading-relaxed group-hover:text-gray-400 transition-colors">استفاده از بهترین ماسک‌ها، واکس‌ها و لوسیون‌های برندهای معتبر جهانی برای سلامت پوست و موی شما.</p>
+                </div>
+
+                <div class="service-card p-6 sm:p-8 rounded-2xl bg-dark-900 border border-white/5 hover:border-gold-500/50 group text-center fade-up" style="transition-delay: 0.2s;">
+                    <div class="service-icon w-14 h-14 sm:w-16 sm:h-16 mx-auto bg-gradient-to-br from-dark-800 to-dark-700 rounded-full flex items-center justify-center mb-4 sm:mb-6 shadow-[0_0_20px_rgba(212,175,55,0.1)]">
+                        <i class="fas fa-coffee text-xl sm:text-2xl text-gold-500"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-2 sm:mb-3 group-hover:text-gold-400 transition-colors">پذیرایی و محیط VIP</h3>
+                    <p class="text-gray-500 text-xs sm:text-sm leading-relaxed group-hover:text-gray-400 transition-colors">در زمان انتظار و حین انجام خدمات، با نوشیدنی‌های گرم و سرد در محیطی آرام پذیرای شما هستیم.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gradient-to-b from-black via-dark-900 to-black pt-16 sm:pt-24 md:pt-32 pb-12 sm:pb-16 border-t border-gold-500/30 relative overflow-hidden" id="about">
+        <div class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-gold-500/50 to-transparent"></div>
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-40 h-1 bg-gradient-to-r from-transparent via-gold-500 to-transparent shadow-[0_0_30px_#d4af37] blur-sm animate-pulse"></div>
+        
+        <div class="absolute inset-0 opacity-10" style="background-image: 
+            radial-gradient(circle at 20% 30%, rgba(212,175,55,0.15) 0%, transparent 40%),
+            radial-gradient(circle at 80% 70%, rgba(212,175,55,0.1) 0%, transparent 40%);
+        "></div>
+        
+        <div class="container mx-auto px-4 sm:px-6 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 sm:gap-12 mb-12 sm:mb-16 md:mb-20">
+                
+                <div class="md:col-span-4 space-y-6 fade-up">
+                    <div class="relative inline-block">
+                        <a href="#" class="logo-text text-5xl font-black tracking-widest block mb-6 hover:scale-105 transition-transform inline-block relative">
+                            ZEINALI
+                            <span class="absolute -bottom-2 right-0 w-full h-0.5 bg-gradient-to-r from-transparent via-gold-500/50 to-transparent"></span>
+                        </a>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed text-base text-justify max-w-md">
+                        آرایشگاه مردانه زینالی در قم، با بهره‌گیری از تجربه استاد ابراهیم زینالی، مکانی برای آقایانی است که به جزئیات اهمیت می‌دهند. کیفیت، هنر و احترام، اصول کار ماست.
+                    </p>
+                    
+                    <div class="flex gap-2 sm:gap-3 pt-4">
+                        <a href="#" class="w-12 h-12 rounded-xl border-2 border-gray-700/50 flex items-center justify-center text-gray-400 hover:bg-gold-500 hover:text-black transition-all">
+                            <i class="fab fa-instagram text-lg"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-xl border-2 border-gray-700/50 flex items-center justify-center text-gray-400 hover:bg-gold-500 hover:text-black transition-all">
+                            <i class="fab fa-whatsapp text-lg"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-xl border-2 border-gray-700/50 flex items-center justify-center text-gray-400 hover:bg-gold-500 hover:text-black transition-all">
+                            <i class="fab fa-telegram text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:col-span-2 md:col-start-6 fade-up" style="transition-delay: 0.1s;">
+                    <div class="relative">
+                        <h5 class="text-white font-bold mb-6 pb-3 inline-block relative text-lg">
+                            <span class="relative z-10">خدمات ما</span>
+                            <span class="absolute bottom-0 right-0 w-full h-0.5 bg-gradient-to-r from-gold-500/60 to-transparent"></span>
+                        </h5>
+                    </div>
+                    <ul class="space-y-3.5">
+                        <li><a href="#" class="text-gray-400 hover:text-gold-400 transition-all">اصلاح مو</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-gold-400 transition-all">طراحی ریش</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-gold-400 transition-all">پاکسازی پوست</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-gold-400 transition-all">ویتامینه مو</a></li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-4 fade-up" style="transition-delay: 0.3s;">
+                    <div class="relative">
+                        <h5 class="text-white font-bold mb-6 pb-3 inline-block relative text-lg">
+                            <span class="relative z-10">تماس با ما</span>
+                            <span class="absolute bottom-0 right-0 w-full h-0.5 bg-gradient-to-r from-gold-500/60 to-transparent"></span>
+                        </h5>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt text-gold-500 mt-1"></i>
+                            <p class="text-gray-300 text-sm">قم، بلوار امین، کوچه ۱۰، پلاک ۴، آرایشگاه زینالی</p>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-phone text-gold-500"></i>
+                            <p class="text-gray-300 text-sm" dir="ltr">0912-XXX-XXXX</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6 p-4 rounded-xl bg-gradient-to-br from-gold-500/5 to-transparent border border-gold-500/10">
+                        <p class="text-gold-400 text-xs uppercase tracking-wider mb-2 font-semibold">ساعات کاری</p>
+                        <p class="text-gray-400 text-sm">شنبه تا پنج‌شنبه: ۹ صبح تا ۹ شب</p>
+                        <p class="text-gray-400 text-sm">جمعه: با تعیین وقت قبلی</p>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="border-t border-gradient-to-r from-transparent via-gold-500/20 to-transparent pt-10 pb-4 text-center">
+                <p class="text-gray-500 text-sm">
+                    © <span class="text-gold-500 font-semibold">۱۴۰۳</span> تمامی حقوق متعلق به آرایشگاه مردانه زینالی است.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        // Toggle Search Box (Now Booking Box)
+        function toggleSearch() {
+            const mobileContainer = document.getElementById('mobile-search-container');
+            const arrow = document.getElementById('search-arrow');
+            
+            if (mobileContainer) {
+                if (mobileContainer.classList.contains('hidden')) {
+                    mobileContainer.classList.remove('hidden');
+                    if (arrow) arrow.style.transform = 'rotate(180deg)';
+                } else {
+                    mobileContainer.classList.add('hidden');
+                    if (arrow) arrow.style.transform = 'rotate(0deg)';
+                }
+            }
+        }
+
+        // Toggle Mobile Menu
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if(menu.classList.contains('translate-x-full')) {
+                menu.classList.remove('translate-x-full');
+                document.body.style.overflow = 'hidden'; // Stop scrolling
+            } else {
+                menu.classList.add('translate-x-full');
+                document.body.style.overflow = 'auto'; // Resume scrolling
+            }
+        }
+
+        // Intersection Observer for Fade Up Animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+        // Swiper Configuration
+        new Swiper(".mySwiper", {
+            slidesPerView: 1,
+            spaceBetween: 30,
+            loop: true,
+            speed: 1000,
+            autoplay: {
+                delay: 4000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            breakpoints: {
+                640: { slidesPerView: 1 },
+                768: { slidesPerView: 2 },
+                1024: { slidesPerView: 3 },
+            },
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-black/90', 'shadow-lg');
+                nav.classList.remove('bg-black/60', 'border-b');
+                nav.style.paddingTop = '10px';
+                nav.style.paddingBottom = '10px';
+            } else {
+                nav.classList.remove('bg-black/90', 'shadow-lg');
+                nav.classList.add('bg-black/60', 'border-b');
+                nav.style.paddingTop = '16px';
+                nav.style.paddingBottom = '16px';
+            }
+        });
+    </script>
+</body>
+</html>
